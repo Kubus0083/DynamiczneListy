@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="org.example.TaskManager">
+  <grid id="27dc6" binding="mainPanel" layout-manager="BorderLayout" hgap="0" vgap="0">
+    <constraints>
+      <xy x="20" y="20" width="500" height="400"/>
+    </constraints>
+    <properties/>
+    <border type="none"/>
+    <children>
+      <grid id="24872" layout-manager="BorderLayout" hgap="0" vgap="0">
+        <constraints border-constraint="North"/>
+        <properties/>
+        <border type="none"/>
+        <children>
+          <component id="ba65a" class="javax.swing.JButton" binding="addButton">
+            <constraints border-constraint="East"/>
+            <properties>
+              <text value="Dodaj"/>
+            </properties>
+          </component>
+          <component id="6d264" class="javax.swing.JTextField" binding="taskInput">
+            <constraints border-constraint="Center"/>
+            <properties/>
+          </component>
+        </children>
+      </grid>
+      <grid id="bda03" layout-manager="BorderLayout" hgap="0" vgap="0">
+        <constraints border-constraint="South"/>
+        <properties/>
+        <border type="none"/>
+        <children>
+          <component id="778e6" class="javax.swing.JLabel" binding="counterLabel">
+            <constraints border-constraint="Center"/>
+            <properties>
+              <text value="Label"/>
+            </properties>
+          </component>
+          <component id="1fda4" class="javax.swing.JButton" binding="deleteButton">
+            <constraints border-constraint="East"/>
+            <properties>
+              <text value="Usuń wybrane"/>
+            </properties>
+          </component>
+        </children>
+      </grid>
+      <component id="4fab8" class="javax.swing.JList" binding="taskList">
+        <constraints border-constraint="Center"/>
+        <properties/>
+      </component>
+    </children>
+  </grid>
+</form>
